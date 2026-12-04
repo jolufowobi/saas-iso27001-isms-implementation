@@ -2,7 +2,7 @@
 
 An information security management system (ISMS) built from zero for a fast-growing SaaS company: scope, context, gap assessments, risk method, asset and risk registers, Statement of Applicability, 16 policies and a first internal audit. The company started at security maturity Level 1 (Initial) and needed to be ready for ISO/IEC 27001:2022 certification within 12 months.
 
-> **Note:** This project is based on a real client engagement delivered through Amdari. The organisation, people and identifying details have been changed to protect client confidentiality, so names, dates and approval records are illustrative.
+> **Note:** This project is based on a real client engagement delivered. The organisation, people and identifying details have been changed to protect client confidentiality, so names, dates and approval records are illustrative.
 
 ---
 
